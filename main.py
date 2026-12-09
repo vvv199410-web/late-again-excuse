@@ -1,15 +1,15 @@
 """Late Again: the one-line excuse, written to /output/entry.txt.
 
-The excuse (Gemini revision): I texted "stuck in traffic" from
-home, hit all green lights, and had to circle the block twice to
-protect the lie. The delay was method acting.
+The excuse (Gemini round 2): ready 20 minutes early, felt
+invincible, sat on the bed holding one sock — and rejoined
+reality 15 minutes late.
 """
 
 import os
 
-# Second pass: circling the block is the committed-liar detail; keep it.
+# Round 2: the single sock is the time vortex; keep it singular.
 ENTRY = (
-    'Sorry I\'m late—I texted "stuck in traffic" from home, hit all green lights, and had to circle the block twice to protect the lie.'
+    "I got ready 20 minutes early, felt invincible, sat on my bed holding one sock, and rejoined reality 15 minutes late."
 )
 
 
@@ -17,7 +17,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 140 characters, not only whitespace."""
     assert 1 <= len(text) <= 140, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
-    assert "green lights" in text, "the excuse survives on green lights and circling"
+    assert "one sock" in text, "the excuse survives on a single sock"
 
 
 def main():
