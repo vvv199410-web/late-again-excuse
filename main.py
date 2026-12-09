@@ -20,6 +20,7 @@ def validate(text):
     assert "one sock" in text, "the excuse survives on a single sock"
 
 
+# The excuse is written verbatim, em-dash and all.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
