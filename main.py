@@ -7,6 +7,7 @@ protect the lie. The delay was method acting.
 
 import os
 
+# Second pass: circling the block is the committed-liar detail; keep it.
 ENTRY = (
     'Sorry I\'m late—I texted "stuck in traffic" from home, hit all green lights, and had to circle the block twice to protect the lie.'
 )
