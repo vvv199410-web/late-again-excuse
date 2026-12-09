@@ -1,3 +1,9 @@
+"""Late Again: the one-line excuse, written to /output/entry.txt.
+
+The excuse: the elevator ran a software update — the doors will open
+in approximately 12 minutes, plus or minus a career.
+"""
+
 import os
 
 ENTRY = (
@@ -5,8 +11,14 @@ ENTRY = (
 )
 
 
+def validate(text):
+    """The gate: UTF-8 text of 1 to 140 characters, not only whitespace."""
+    assert 1 <= len(text) <= 140, f"entry is {len(text)} characters"
+    assert text.strip(), "entry must not be only whitespace"
+
+
 def main():
-    assert 1 <= len(ENTRY) <= 140, f"entry is {len(ENTRY)} characters"
+    validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
